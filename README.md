@@ -26,6 +26,7 @@ cleanly structured, honestly documented, and verified to build.
 | [**SCT_ML_02**](https://github.com/Mehaboobsania/SCT_ML_02) | **Customer Segmentation**: KMeans clustering, preprocessing, elbow + silhouette, cluster profiles, Markdown report, saved scaler + model. | Python, scikit-learn, pandas, NumPy, matplotlib, seaborn, **KMeans** |
 | [**CODSOFT**](https://github.com/Mehaboobsania/CODSOFT) | **Artificial Intelligence internship tasks**: rule-based chatbot, Tic-Tac-Toe vs unbeatable **minimax AI**, movie **recommendation system**. | Python, scikit-learn, pandas |
 | [**csma-cd-simulator**](https://github.com/Mehaboobsania/csma-cd-simulator) | **CSMA/CD** network simulation in C: sensing, random collision, **JAM**, backoff, retry, channel release. | **C** |
+| [**MEMORY-ALLOCATION-SIMULATOR**](https://github.com/Mehaboobsania/MEMORY-ALLOCATION-SIMULATOR) | **Contiguous memory-allocation simulator**: first-fit, best-fit, worst-fit, next-fit, splitting + coalescing, compaction, external-fragmentation stats, CLI + trace + tests. | Python, pytest, argparse |
 | [**traffic_management_system**](https://github.com/Mehaboobsania/traffic_management_system) | Traffic management system: **Oracle SQL** schema, seed data, queries, `accident_details` view. | SQL, **Oracle Database** |
 
 *More on my repos: small learning projects, quantum experiments, and documentation-driven work.*
