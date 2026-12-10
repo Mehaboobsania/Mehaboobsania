@@ -33,12 +33,29 @@ cleanly structured, honestly documented, and verified to build.
 
 ---
 
+## 👥 Team Projects
+
+Projects contributed to / completed with teammates; original team repos are read-only references. Enhanced, build-verified copies live in my account:
+
+| Project | Original | Completed version |
+|---|---|---|
+| **Memory Allocation** — Java first-fit, best-fit, worst-fit, tests + CLI + docs | [Mizbanausheen/Memory-Allocation](https://github.com/Mizbanausheen/Memory-Allocation) | [**Memory-Allocation**](https://github.com/Mehaboobsania/Memory-Allocation) |
+| **Volunteering Platform** — CleanOcean React events + suggestions + experiences + chatbot + localStorage demo auth | [Mizbanausheen/Volunteering-platform](https://github.com/Mizbanausheen/Volunteering-platform) | [**Volunteering-platform**](https://github.com/Mehaboobsania/Volunteering-platform) |
+| **Traffic Management** — MySQL schema, inserts, views, procedures, triggers, queries; corrected `Rank`; runnable reset/run; referential checks | [Mizbanausheen/Traffic-management-system](https://github.com/Mizbanausheen/Traffic-management-system) | [**Traffic-management-system**](https://github.com/Mehaboobsania/Traffic-management-system) |
+| **Hand Gesture Volume Control** — Windows webcam volume via MediaPipe + OpenCV + PyCaw; tested mapping + robust shutdown + CLI | [Mizbanausheen/hand-gesture-volume-control](https://github.com/Mizbanausheen/hand-gesture-volume-control) | [**hand-gesture-volume-control**](https://github.com/Mehaboobsania/hand-gesture-volume-control) |
+
+*Related own project:* [**MEMORY-ALLOCATION-SIMULATOR**](https://github.com/Mehaboobsania/MEMORY-ALLOCATION-SIMULATOR) — separate Python contiguous-memory simulator with `first/best/worst/next-fit`, compaction + stats.  
+*Related own project:* [**traffic_management_system**](https://github.com/Mehaboobsania/traffic_management_system) — separate Oracle SQL traffic project. **No changes were made in `Mizbanausheen`.**
+
+---
+
 ## 🧠 Skills
 
 **Languages:** Python · TypeScript · JavaScript · C · SQL · HTML/CSS  
-**AI & Machine Learning:** scikit-learn · pandas · NumPy · KMeans · LLM integrations · RAG · OCR adapters · sentence-level citation pipelines · honest synthetic fallbacks  
+**AI & Machine Learning:** scikit-learn · pandas · NumPy · KMeans · LLM integrations · RAG · OCR adapters · **OpenCV** · **MediaPipe** · honest synthetic fallbacks  
 **Web Development:** React · Next.js · FastAPI · Node.js · Express · Vite · Tailwind CSS · shadcn-ui · WebSockets  
-**Databases:** PostgreSQL · MongoDB · SQLite · Oracle SQL · SQLAlchemy · Alembic · Mongoose  
+**Databases:** **MySQL** · PostgreSQL · MongoDB · SQLite · Oracle SQL · SQLAlchemy · Alembic · Mongoose · views · stored procedures · triggers  
+**System Audio / Windows:** **PyCaw** · comtypes · webcam gesture control *(real hardware output separately scoped)*  
 **Cloud / DevOps:** AWS CDK · AWS Lambda · Docker Compose · Git · GitHub · serverless · CI checks  
 **Testing & Quality:** pytest · Vitest · Playwright · Supertest · type checking · production builds  
 
@@ -59,13 +76,13 @@ cleanly structured, honestly documented, and verified to build.
 GitHub doesn't expose profile pinning via API. Recommended 6 pins for recruiters:
 
 1. `LifeKey`
-2. `Incident-Response-Agent`
-3. `CertVault`
-4. `quantum-spark`
-5. `SCT_ML_01` *(or `SCT_ML_02`)*
-6. `git_related-devops-`
+2. `CertVault`
+3. `Volunteering-platform`
+4. `Memory-Allocation`
+5. `hand-gesture-volume-control`
+6. `Traffic-management-system`
 
-*(Swap the trivial learning repos for these.)*
+*(Other strong extras: `Incident-Response-Agent`, `quantum-spark`, `SCT_ML_01`, `SCT_ML_02`, `CODSOFT`, `git_related-devops-`, `MEMORY-ALLOCATION-SIMULATOR`, `traffic_management_system`, `csma-cd-simulator`.)*
 
 ---
 
